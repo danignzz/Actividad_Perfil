@@ -1,0 +1,162 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.navbarra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #82bdfcca;
+  padding: 10px 20px;
+  border-bottom: 1px solid #6b4df1a9;
+  box-shadow: 0 2px 6px rgba(104, 73, 228, 0.3);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.botton {
+  background-color: #90a1a7;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.columna-izquierda {
+  flex: 2;
+}
+
+.sidebarra {
+  flex: 1;
+}
+.tarjeta-educacion,
+.solicitudes-conexion,
+.conexiones {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px  rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+  overflow: hidden;
+  padding: 20px;
+}
+.tarjeta-perfil{
+  width: 100%;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+.header {
+  background-color: #00bfff;
+  height: 120px;
+  width: 190%;
+}
+
+.img-perfil {
+  width: 170px;
+  border-radius: 70%;
+  margin-top: -50px;
+  margin-left: 20px;
+  border: 4px solid white;
+  height: 170px;
+}
+
+.perfil-info {
+  margin-top: 10px;
+  position: relative;
+  height: 300px;
+  padding: 0 20px;
+}
+.perfil-info h1{
+  margin: 10px;
+}
+.perfil-info p{
+  padding: 12px;
+}
+
+.edit-perfil-btn {
+   background-color: #90a1a7;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  position:absolute;
+  bottom:1;
+
+}
+
+.educacion {
+  padding: 20px;
+}
+.educacion h3{
+  margin: 10px;
+}
+
+.card-header {
+  background-color: #82bdfcca;
+  padding: 10px 15px;
+  border-bottom: 1px solid #074c9b;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.Solicitud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.actions button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.aceptar {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.rechazar {
+  background-color: #f44336;
+  color: white;
+}
+
+.conexiones ul {
+  list-style: none;
+  padding: 10px 15px;
+}
+
+.conexiones li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
